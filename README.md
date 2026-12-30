@@ -12,9 +12,9 @@ I am a post graduate computer scientist currently enlisted with the AgriFoRwArdS
 
 <p align = "center">
 
-  [<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/mazvydas-gudelis-a46444168/)
-  [<img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"/>](https://www.instagram.com/thememorydealer/)
-  [<img src="https://img.shields.io/badge/Stack Overflow-%23FE7A16.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white"/>](https://stackoverflow.com/users/10503240/od1n)
+  <a href="https://www.linkedin.com/in/mazvydas-gudelis-a46444168/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/thememorydealer/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://stackoverflow.com/users/10503240/od1n"><img src="https://img.shields.io/badge/Stack Overflow-%23FE7A16.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white"/></a>
 </p>
 
 
